@@ -1,0 +1,13 @@
+# _redirects file
+
+# Redirects all traffic from /api/... to the DevvE Testnet API
+/api/* https://devve.testnet.devvio.com/:splat 200
+
+# Proxy CoinGecko Pro API to avoid browser CORS in production
+/cg/* https://pro-api.coingecko.com/:splat 200
+
+# Optional: Proxy BlockCypher in production
+/bc/* https://api.blockcypher.com/:splat 200
+
+# Optional: Proxy Blockscout (Polygon Amoy)
+/blockscout/* https://blockscout.com/polygon/amoy/:splat 200

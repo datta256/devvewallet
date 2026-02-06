@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "cracker-wallet",
+  "version": "1.0.0",
+  "description": "A browser extension wallet for Devve Testnet",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://devve.testnet.devvio.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

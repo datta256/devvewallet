@@ -1,0 +1,4 @@
+# _redirects file
+
+# Redirects all traffic from /api/... to the DevvE Testnet API
+/api/* https://devve.testnet.devvio.com/:splat 200
