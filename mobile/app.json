@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Devve Bridge Mobile",
+    "slug": "devve-bridge-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "devve",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.dattsraj.devvebridgemobile"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "28848bf0-d8db-4e4f-b4ed-307a57fb7b70"
+      }
+    }
+  }
+}

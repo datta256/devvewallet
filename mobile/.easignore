@@ -1,0 +1,12 @@
+# Exclude large/unnecessary files from EAS build archive
+node_modules/
+.expo/
+.android/
+.ios/
+android/build/
+ios/build/
+.git/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
